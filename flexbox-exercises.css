@@ -1,0 +1,78 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+
+/* Flexbox Rules
+-----------------------------*/
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* Flexbox Basics
+----------------------------*/
+#basics .example {
+    display: flex;
+}
+
+
+/* Alignment & Distribution
+----------------------------*/
+#alignment .content {
+    display: flex;
+    justify-content: space-around;
+}
+
+#alignment .justify-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+#alignment .align-items {
+    display: flex;
+    align-items: center;
+}
+
+
+/* Growing & Shrinking
+---------------------------*/
+#growing .example {
+    display: flex;
+}
+
+.grow-1 {
+    flex-grow: 1;
+}
+
+.grow-2 {
+    flex-grow: 2;
+}
+
+.grow-3 {
+    flex-grow: 1;
+}
+
+
+/* Changing Order
+-------------------------*/
+#order .example {
+    display: flex;
+}
+
+.order-3 {
+    order: 1;
+}
